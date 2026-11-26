@@ -41,5 +41,10 @@ namespace LibraryManagementSystem
             OpenFormInTab(new frmMembers(), tabMembersManagement);
             OpenFormInTab(new frmBorrowings(), tabBorrowReturn);
         }
+
+        private void Main_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

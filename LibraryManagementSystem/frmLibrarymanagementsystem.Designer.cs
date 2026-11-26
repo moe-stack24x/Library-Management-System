@@ -84,7 +84,7 @@
             this.Main.Size = new System.Drawing.Size(1163, 606);
             this.Main.TabIndex = 0;
             this.Main.Text = "Home";
-          
+            this.Main.Click += new System.EventHandler(this.Main_Click);
             // 
             // pictureBox1
             // 
