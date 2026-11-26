@@ -10,7 +10,7 @@ This project follows the 3-Tier Software Architecture to ensure separation of co
 
 🖥️ Presentation Layer
 
-"LibraryManagementSystem"
+LibraryManagementSystem
 
 Windows Forms UI responsible for:
 
@@ -21,7 +21,7 @@ Windows Forms UI responsible for:
 
 🧠 Business Logic Layer
 
-"LibraryManagementSystem.Business"
+LibraryManagementSystem.Business
 
 Responsible for:
 
@@ -32,7 +32,7 @@ Responsible for:
 
 🗄️ Data Access Layer
 
-"LibraryManagementSystem.DataAccess"
+LibraryManagementSystem.DataAccess
 
 Responsible for database operations using ADO.NET:
 
@@ -80,7 +80,7 @@ Responsible for database operations using ADO.NET:
 
 🗄️ Database
 
-The application uses Microsoft SQL Server with the following main tables:
+The application uses Microsoft SQL Server with a database containing the following main tables:
 
 - "Authors"
 - "Categories"
@@ -89,6 +89,17 @@ The application uses Microsoft SQL Server with the following main tables:
 - "Borrowings"
 
 The "Borrowings" table connects books and members using foreign key relationships.
+
+Database Scripts
+
+The database scripts are available in the "DataBase" folder:
+
+- "LibraryManagementSystem.sql"
+- "LibraryManagementSystem_Full.sql"
+
+The full database script includes database objects and data, provided that it was exported using the Schema and data option.
+
+You can use these scripts to create and configure the database through SQL Server Management Studio (SSMS).
 
 ---
 
@@ -100,17 +111,18 @@ The "Borrowings" table connects books and members using foreign key relationship
 - One Book → Many Borrowing Records
 
 ---
-## 🛠️ Tech Stack
 
-| Technology | Usage |
-|------------|-------|
-| C# | Application development |
-| .NET Framework | Application framework |
-| Windows Forms | Graphical User Interface |
-| ADO.NET | Database access |
-| Microsoft SQL Server | Database |
-| Visual Studio | Development Environment |
-| 3-Tier Architecture | Application architecture |
+🛠️ Tech Stack
+
+Technology| Usage
+C#| Application development
+.NET Framework| Application framework
+Windows Forms| Graphical User Interface
+ADO.NET| Database access
+Microsoft SQL Server| Database
+Visual Studio| Development Environment
+3-Tier Architecture| Application architecture
+
 ---
 
 🚀 Getting Started
@@ -125,13 +137,14 @@ Open the solution in Visual Studio.
 
 3. Configure the Database
 
-Create the required SQL Server database and tables, then update the connection string in:
-
-"clsDataAccessSettings"
+1. Open SQL Server Management Studio (SSMS).
+2. Locate the database scripts in the "DataBase" folder.
+3. Use the full database script to create the database, tables, relationships, and included data.
+4. Update the connection string in "clsDataAccessSettings" according to your SQL Server instance.
 
 4. Run the Application
 
-Build and run the project.
+Build and run the project using Visual Studio.
 
 ---
 
@@ -154,4 +167,4 @@ This project was developed to practice and demonstrate:
 
 Mohammad
 
-Built as a learning project while studying   Curse number 18 {C# & DataBase Connectivity(ADO.NET)} in ProgrammingAdvices RoadMap.
+Built as a learning project while studying Course 18: C# & Database Connectivity (ADO.NET) in the Programming Advices Roadmap.
